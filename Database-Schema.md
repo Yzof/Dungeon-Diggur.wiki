@@ -23,7 +23,8 @@ upvotes         | integer   | counter
 downvotes       | integer   | counter
 create_at       | integer   | not null
 updated_at      | integer   | not null
-parent_id       | integer   | not null, indexed, unique, foreign key
+parent_id       | integer   | indexed, unique, foreign key
+gallery_id      | integer   | not null, indexed, unique, foreign key
 
 
 ## comments join
