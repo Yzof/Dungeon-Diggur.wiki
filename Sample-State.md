@@ -1,4 +1,4 @@
-
+```js
 {
   entities: {
     galleries: {
@@ -96,3 +96,4 @@
     galleryForm: ["Invalid Gallery"]
   }
 }
+```
