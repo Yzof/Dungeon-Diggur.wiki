@@ -1,20 +1,21 @@
 ## General
 + 'App'
   + 'Nav'
-  + 'Dashboard'
+  + 'Dashboard'(Main Gallery)
 
 ## Dashboard
 + 'GalleryIndexContainer'
   + 'GalleryIndex'
     + 'GalleryIndexItem'
-
-+ 'SearchDropDown'
-  + 'Tags'
-  + 'Qualifier'
-
+![](https://imgur.com/QLKzRlv.png)
 ## Session Form
 + 'SessionFormContainer'
   + 'SessionForm'
+
+## Login / Signup 
+![](https://imgur.com/uLRWqwE.png)
+![](https://i.imgur.com/o3HJgM4.png)
+
 
 ## Gallery Show
 + 'GalleryIndexContainer'
@@ -25,10 +26,14 @@
   + 'UserCommentIndex'
     + 'UserCommentItem'
 
+![](https://i.imgur.com/3uCqyd1.png)
+
 ## New Image Modul
 + 'ImageFormContainer'
   + 'ImageForm'
+![](https://i.imgur.com/IbIFXf2.png)
 
-## New Gallery
+## New/Edit Gallery
 + 'GalleryFormContainer'
   + 'GalleryForm'
+![](https://i.imgur.com/gKmTG9Q.png)
