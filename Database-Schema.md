@@ -26,6 +26,7 @@ child_id        | integer   | indexed, unique, foreign key
 gallery_id      | integer   | not null, indexed, unique, foreign key
 create_at       | integer   | not null
 updated_at      | integer   | not null
+
 A Comment has many children. A Comment belongs to a author(user), a gallery, and a parent(comment).
 
 ## comments join
