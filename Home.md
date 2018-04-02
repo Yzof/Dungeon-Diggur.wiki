@@ -5,5 +5,5 @@ For more information visit:
 * [MVP List](https://github.com/Yzof/Dungeon-Diggur/wiki/MVP-List)
 * [Database Schema](https://github.com/Yzof/Dungeon-Diggur/wiki/Database-Schema)
 * [Routes](https://github.com/Yzof/Dungeon-Diggur/wiki/Routes)
-* [Component Hierchy (wireframes)](https://github.com/Yzof/Dungeon-Diggur/wiki/Component-Heirarchy-with-Wireframes)
+* [Component Hierarchy With Wireframes](https://github.com/Yzof/Dungeon-Diggur/wiki/Component-Hierarchy-with-Wireframes)
 * [Sample State](https://github.com/Yzof/Dungeon-Diggur/wiki/Sample-State)
