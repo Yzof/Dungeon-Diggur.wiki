@@ -61,7 +61,6 @@ column name     | data type | details
 id              | integer   | not null, primary key
 target_type     | integer   | not null, either "comment" or "gallery"
 target_id       | integer   | not null, indexed
-current_user_liked| boolean | not null, indicates if the Current User has voted
 current_user_vote| string   | Indicates what type of vote the user has, either "up" or "down"
 upvotes         | integer   | counter
 downvotes       | integer   | counter
