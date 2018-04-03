@@ -1,5 +1,5 @@
 
-## users
+## Users
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
@@ -12,7 +12,7 @@ A User has many galleries, comments, and favorites.
 ***
 
 
-## comments
+## Comments
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
@@ -29,7 +29,7 @@ A Comment has many children. A Comment belongs to a author(user), a gallery, and
 ***
 
 
-## gallery
+## Gallery
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
@@ -44,7 +44,7 @@ A Gallery belongs to an author and it has many comments, tags, and images.
 ***
 
 
-## image
+## Image
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
@@ -67,10 +67,12 @@ current_user_liked| boolean | not null, indicates if the Current User has voted
 upvotes         | integer   | counter
 downvotes       | integer   | counter
 
+This table represents the upvote/downvote data for our models.
+
 ***
 
 
-## taggings
+## Taggings
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
