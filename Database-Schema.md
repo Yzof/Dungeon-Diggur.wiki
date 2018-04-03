@@ -59,13 +59,13 @@ An Image belongs to a gallery.
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-target_type     | integer   | not null, either "comment" or "gallery"
-target_id       | integer   | not null, indexed
+targetable_type | integer   | not null, either "comment" or "gallery"
+targetable_id   | integer   | not null, indexed
 current_user_vote| string   | Indicates what type of vote the user has, either "up" or "down"
 upvotes         | integer   | counter
 downvotes       | integer   | counter
 
-This table represents the upvote/downvote data for our models.
+This table represents the upvote/downvote data for our models. NOTE: USE POLYMORPHIC ASSOCIATION
 
 ***
 
