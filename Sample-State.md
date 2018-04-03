@@ -49,7 +49,7 @@
         id: 13,
         gallery_id: 1,
         image_url: "/app/assets/images/orc_captain.png"
-      }      
+      }
     },
     users: {
       3: {
@@ -88,7 +88,22 @@
     }
     }
     votes: {
-      WIP
+      1: {
+        id: 1,
+        targetable_type: "gallery",
+        targetable_id: 1,
+        current_user_vote: null,
+        upvotes: 234,
+        downvotes: 62
+      },
+      2: {
+        id: 2,
+        targetable_type: "comment",
+        targetable_id: 1,
+        current_user_vote: "up",
+        upvotes: 12,
+        downvotes: 35
+      }
     }
   },
   ui:{
