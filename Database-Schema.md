@@ -20,7 +20,7 @@ body            | string    | not null
 user_id         | integer   | not null, indexed, unique, foreign key
 parent_id       | integer   | indexed, unique, foreign key
 gallery_id      | integer   | not null, indexed, unique, foreign key
-create_at       | integer   | not null
+created_at       | integer   | not null
 updated_at      | integer   | not null
 
 A Comment has many children. A Comment belongs to a author(user), a gallery, and a possible parent(comment).
@@ -32,10 +32,8 @@ A Comment has many children. A Comment belongs to a author(user), a gallery, and
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-image_id        | integer   | not null, indexed, foreign key
 author_id       | integer   | not null, indexed, unique, foreign key
-tag_id          | integer   | not null, indexed, unique, foreign key
-create_at       | integer   | not null
+created_at       | integer   | not null
 updated_at      | integer   | not null
 
 A Gallery belongs to an author and it has many comments, tags, and images.
@@ -49,7 +47,7 @@ column name     | data type | details
 id              | integer   | not null, primary key
 gallery_id      | integer   | not null, indexed, foreign key
 image_url       | string    | not null,
-create_at       | integer   | not null
+created_at       | integer   | not null
 updated_at      | integer   | not null
 
 An Image belongs to a gallery.
@@ -70,12 +68,19 @@ This table represents the upvote/downvote data for our models. NOTE: USE POLYMOR
 ***
 
 
-## Taggings
+## Tags
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
 name            | string    | not null, unique
+created_at       | integer   | not null
+
+## Taggings
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+tag_id          | integer   | not null, unique
 gallery_id      | integer   | not null, indexed
-create_at       | integer   | not null
+created_at      | integer   | not null
 
 A tag belongs to many galleries.
