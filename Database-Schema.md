@@ -7,7 +7,7 @@ username        | string    | not null, indexed, unique
 password_digest | string    | not null
 session_token   | string    | not null, indexed, unique
 
-A User has many galleries, comments, and favorites.
+A User has many galleries and comments.
 
 ***
 
