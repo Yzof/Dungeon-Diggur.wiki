@@ -17,9 +17,6 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
 body            | string    | not null
-has_been_voted  | boolean   | checks current users voted on the comment
-upvotes         | integer   | counter
-downvotes       | integer   | counter
 user_id         | integer   | not null, indexed, unique, foreign key
 parent_id       | integer   | indexed, unique, foreign key
 child_id        | integer   | indexed, unique, foreign key
@@ -28,20 +25,6 @@ create_at       | integer   | not null
 updated_at      | integer   | not null
 
 A Comment has many children. A Comment belongs to a author(user), a gallery, and a parent(comment).
-
-## comments join
-column name     | data type | details
-----------------|-----------|-----------------------
-id              | integer   | not null, primary key
-user_id         | integer   | not null, indexed
-comment_id      | integer   | not null, indexed
-
-## comment-chain join
-column name     | data type | details
-----------------|-----------|-----------------------
-id              | integer   | not null, primary key
-parent_id         | integer   | not null, indexed
-child_id      | integer   | not null, indexed
 
 ***
 
@@ -52,24 +35,11 @@ column name     | data type | details
 id              | integer   | not null, primary key
 image_id        | integer   | not null, indexed, foreign key
 author_id       | integer   | not null, indexed, unique, foreign key
-favored_id      | integer   | foreign key
 tag_id          | integer   | not null, indexed, unique, foreign key
-has_been_voted  | boolean   | checks current users voted on the comment
-upvotes         | integer   | counter
-downvotes       | integer   | counter
 create_at       | integer   | not null
 updated_at      | integer   | not null
 
-A Gallery belongs to an author, and a favored(user). A Gallery has many comments, tags, and images.
-## Aaron, whats a word for the person who does the favoring?
-
-## gallery join
-column name     | data type | details
-----------------|-----------|-----------------------
-id              | integer   | not null, primary key
-user_id         | integer   | not null, indexed
-gallery_id      | integer   | not null, indexed
-
+A Gallery belongs to an author and it has many comments, tags, and images.
 
 ***
 
@@ -86,28 +56,21 @@ updated_at      | integer   | not null
 
 An Image belongs to a gallery and a user.
 
-## image join
-column name     | data type | details
-----------------|-----------|-----------------------
-id              | integer   | not null, primary key
-image_id        | integer   | not null, indexed
-gallery_id      | integer   | not null, indexed
-
-## Aaron Should I include the user who owns the image in this table as well?
-
 ***
-## favorites join
+## Votes
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-user_id         | integer   | not null, indexed
-gallery_id      | integer   | not null, indexed
-
+target_type     | integer   | not null, either "comment" or "gallery"
+target_id       | integer   | not null, indexed
+current_user_liked| boolean | not null, indicates if the Current User has voted
+upvotes         | integer   | counter
+downvotes       | integer   | counter
 
 ***
 
 
-## tags
+## taggings
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
@@ -116,10 +79,3 @@ gallery_id      | integer   | not null, indexed
 create_at       | integer   | not null
 
 A tag belongs to many galleries.
-
-## tags join
-column name     | data type | details
-----------------|-----------|-----------------------
-id              | integer   | not null, primary key
-tag_id          | integer   | not null, indexed
-gallery_id      | integer   | not null, indexed
