@@ -19,12 +19,11 @@ id              | integer   | not null, primary key
 body            | string    | not null
 user_id         | integer   | not null, indexed, unique, foreign key
 parent_id       | integer   | indexed, unique, foreign key
-child_id        | integer   | indexed, unique, foreign key
 gallery_id      | integer   | not null, indexed, unique, foreign key
 create_at       | integer   | not null
 updated_at      | integer   | not null
 
-A Comment has many children. A Comment belongs to a author(user), a gallery, and a parent(comment).
+A Comment has many children. A Comment belongs to a author(user), a gallery, and a possible parent(comment).
 
 ***
 
