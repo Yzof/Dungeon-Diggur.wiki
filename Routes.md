@@ -11,19 +11,18 @@
 * PATCH /api/galleries/:id - Add image, tag, body, comment id; Changes upvote/downvote count
 * DELETE /api/galleries/:id - Delete Gallery
 
+During the Gallery get request, both the comments and the images are retrieved as well. 
+
 ***
 
 ## Comments
-* GET /api/comments - Fetches relevant Comments for a gallery (Sent along with the gallery request itself?)
 * POST /api/comments - Creates a comment
-* PATCH /api/comments/:id - Edits a Comment; changes upvote/downvote count
+* PATCH /api/comments/:id - Edits a Comment;
 * DELETE /api/comments/:id - Deletes a comment. Leaves children comments. Content replaced with DELETED
 
 ***
 
 ## Images
-* GET /api/images - Fetches relevant images
-* GET /api/images/:id - Fetches single image
 * DELETE /api/images/:id - Deletes an image
 
 ***
