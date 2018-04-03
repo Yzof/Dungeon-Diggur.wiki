@@ -49,12 +49,11 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
 gallery_id      | integer   | not null, indexed, foreign key
-user_id         | integer   | not null, indexed, unique, foreign key
 image_url       | string    | not null,
 create_at       | integer   | not null
 updated_at      | integer   | not null
 
-An Image belongs to a gallery and a user.
+An Image belongs to a gallery.
 
 ***
 ## Votes
