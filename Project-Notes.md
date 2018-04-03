@@ -1,0 +1,5 @@
+- For fetching the Galleries, images, and comments, nest them together in the jbuilder for the gallery get request.
+- For tags use PolyMorphic Associations
+- For the taggings slice/table, to keep look-up constant speed, format the access_id as "type_typeId" eg: "gallery_1" or "comment_2".
+- Use cloudinary for image host. demo here: [Cloudinary](https://vimeo.com/164612621)
+- Storing the actual count of the upvotes/downvotes is bad practice, it's best to keep each users vote stored in a table, then when necessary count the whole column for each type. Use Active Records enum to make it easier to assign a numerical value to the string "up" and "down"
