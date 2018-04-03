@@ -11,8 +11,6 @@
       2:{
         id: 2,
         user_id: 3,
-        // Tags have id's
-        tags: [14],
         created_at: 1656783518,
         updated_at: 1656783518
       }
