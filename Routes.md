@@ -22,6 +22,7 @@ During the Gallery get request, both the comments and the images are retrieved a
 ***
 
 ## Images
+* POST /api/images - Adds an image
 * DELETE /api/images/:id - Deletes an image
 
 ***
