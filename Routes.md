@@ -8,7 +8,6 @@
 * GET /api/galleries - Fetches relevant Galleries (Auto Fetches Images?) (Filtered)
 * GET /api/galleries/:id - Fetches Single Gallery
 * POST /api/galleries - Create Gallery, optional params for image id's
-* PATCH /api/galleries/:id - Add image, tag, body, comment id; Changes upvote/downvote count
 * DELETE /api/galleries/:id - Delete Gallery
 
 During the Gallery get request, both the comments and the images are retrieved as well. 
